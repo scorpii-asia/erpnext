@@ -34,8 +34,10 @@
 		{% } %}
 		</div>
 		<div class="pull-right">
-		{% if(filters.credit_limit) { %}
+		{% if (filters.credit_limit) { %}
+			{% if (filters.show_credit_limits) { %}
 			<strong>{%= __("Credit Limit") %}:</strong> {%= format_currency(filters.credit_limit) %}
+			{% } %}
 		{% } %}
 		</div>
 	</div>

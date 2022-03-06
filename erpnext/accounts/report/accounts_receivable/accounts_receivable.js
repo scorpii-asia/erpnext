@@ -162,6 +162,11 @@ frappe.query_reports["Accounts Receivable"] = {
 			"fieldtype": "Check",
 		},
 		{
+			"fieldname": "show_credit_limits",
+			"label": __("Show Credit Limits"),
+			"fieldtype": "Check",
+		},
+		{
 			"fieldname": "tax_id",
 			"label": __("Tax Id"),
 			"fieldtype": "Data",
