@@ -1,12 +1,7 @@
 {
  "cards_label": "",
  "category": "Modules",
- "charts": [
-  {
-   "chart_name": "Purchase Order Trends",
-   "label": "Purchase Order Trends"
-  }
- ],
+ "charts": [],
  "charts_label": "",
  "creation": "2020-01-28 11:50:26.195467",
  "developer_mode_only": 0,
@@ -17,6 +12,7 @@
  "hide_custom": 0,
  "icon": "buying",
  "idx": 0,
+ "is_default": 0,
  "is_standard": 1,
  "label": "Buying",
  "links": [
@@ -467,8 +463,8 @@
    "type": "Link"
   }
  ],
- "modified": "2020-12-01 13:38:38.615167",
- "modified_by": "Administrator",
+ "modified": "2021-11-02 22:03:17.292928",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "Buying",
  "name": "Buying",
  "onboarding": "Buying",

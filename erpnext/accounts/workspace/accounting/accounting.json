@@ -1,11 +1,6 @@
 {
  "category": "Modules",
- "charts": [
-  {
-   "chart_name": "Profit and Loss",
-   "label": "Profit and Loss"
-  }
- ],
+ "charts": [],
  "creation": "2020-03-02 15:41:59.515192",
  "developer_mode_only": 0,
  "disable_user_customization": 0,
@@ -1082,8 +1077,8 @@
    "type": "Link"
   }
  ],
- "modified": "2021-08-23 16:06:34.167267",
- "modified_by": "Administrator",
+ "modified": "2021-10-24 22:48:09.176746",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "Accounts",
  "name": "Accounting",
  "onboarding": "Accounts",

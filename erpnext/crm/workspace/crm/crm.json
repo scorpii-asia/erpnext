@@ -1,10 +1,6 @@
 {
  "category": "Modules",
- "charts": [
-  {
-   "chart_name": "Territory Wise Sales"
-  }
- ],
+ "charts": [],
  "creation": "2020-01-23 14:48:30.183272",
  "developer_mode_only": 0,
  "disable_user_customization": 0,
@@ -14,6 +10,7 @@
  "hide_custom": 0,
  "icon": "crm",
  "idx": 0,
+ "is_default": 0,
  "is_standard": 1,
  "label": "CRM",
  "links": [
@@ -363,8 +360,8 @@
    "type": "Link"
   }
  ],
- "modified": "2020-12-01 13:38:36.871352",
- "modified_by": "Administrator",
+ "modified": "2021-11-03 13:12:27.026482",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "CRM",
  "name": "CRM",
  "onboarding": "CRM",

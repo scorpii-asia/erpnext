@@ -293,8 +293,13 @@
  "icon": "fa fa-file-text",
  "idx": 1,
  "is_submittable": 1,
- "links": [],
- "modified": "2021-05-27 16:06:17.352572",
+ "links": [
+  {
+   "link_doctype": "Service Report",
+   "link_fieldname": "maintenance_visit"
+  }
+ ],
+ "modified": "2022-02-20 15:56:13.051448",
  "modified_by": "Administrator",
  "module": "Maintenance",
  "name": "Maintenance Visit",

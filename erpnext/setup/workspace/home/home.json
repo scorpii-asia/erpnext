@@ -16,8 +16,9 @@
  "links": [
   {
    "hidden": 0,
+   "icon": "healthcare",
    "is_query_report": 0,
-   "label": "Accounting",
+   "label": "EHDR Team",
    "onboard": 0,
    "type": "Card Break"
   },
@@ -25,8 +26,8 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Chart of Accounts",
-   "link_to": "Account",
+   "label": "Service Request",
+   "link_to": "Service Request",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
@@ -35,8 +36,8 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Company",
-   "link_to": "Company",
+   "label": "Service Assessment",
+   "link_to": "Service Assessment",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
@@ -45,26 +46,17 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Customer",
-   "link_to": "Customer",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Supplier",
-   "link_to": "Supplier",
-   "link_type": "DocType",
+   "label": "Data Recovery Report",
+   "link_to": "Data Recovery Report",
+   "link_type": "Report",
    "onboard": 1,
    "type": "Link"
   },
   {
    "hidden": 0,
+   "icon": "support",
    "is_query_report": 0,
-   "label": "Stock",
+   "label": "EHSI Team",
    "onboard": 0,
    "type": "Card Break"
   },
@@ -72,8 +64,8 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Item",
-   "link_to": "Item",
+   "label": "Service Contract",
+   "link_to": "Service Contract",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
@@ -82,8 +74,8 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Warehouse",
-   "link_to": "Warehouse",
+   "label": "Service Request",
+   "link_to": "Service Request",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
@@ -92,65 +84,44 @@
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Brand",
-   "link_to": "Brand",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Unit of Measure (UOM)",
-   "link_to": "UOM",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Stock Reconciliation",
-   "link_to": "Stock Reconciliation",
+   "label": "Service Report",
+   "link_to": "Service Report",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
   },
   {
    "hidden": 0,
+   "icon": "agriculture",
    "is_query_report": 0,
-   "label": "Human Resources",
+   "label": "EHDR / EHSI SALES DOCS",
    "onboard": 0,
    "type": "Card Break"
   },
   {
-   "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Employee",
-   "link_to": "Employee",
+   "label": "Sales Quotation",
+   "link_to": "Quotation",
    "link_type": "DocType",
-   "onboard": 1,
+   "onboard": 0,
    "type": "Link"
   },
   {
-   "dependencies": "Employee",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Employee Attendance Tool",
-   "link_to": "Employee Attendance Tool",
+   "label": "Sales Order",
+   "link_to": "Sales Order",
    "link_type": "DocType",
-   "onboard": 1,
+   "onboard": 0,
    "type": "Link"
   },
   {
    "dependencies": "",
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Salary Structure",
-   "link_to": "Salary Structure",
+   "label": "Delivery Note",
+   "link_to": "Delivery Note",
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
@@ -171,87 +142,10 @@
    "link_type": "DocType",
    "onboard": 1,
    "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Customer Group",
-   "link_to": "Customer Group",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Territory",
-   "link_to": "Territory",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Data Import and Settings",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Import Data",
-   "link_to": "Data Import",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Opening Invoice Creation Tool",
-   "link_to": "Opening Invoice Creation Tool",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Chart of Accounts Importer",
-   "link_to": "Chart of Accounts Importer",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Letter Head",
-   "link_to": "Letter Head",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
-  },
-  {
-   "dependencies": "",
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Email Account",
-   "link_to": "Email Account",
-   "link_type": "DocType",
-   "onboard": 1,
-   "type": "Link"
   }
  ],
- "modified": "2021-04-19 15:48:44.089927",
- "modified_by": "Administrator",
+ "modified": "2022-06-01 23:21:33.778163",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "Setup",
  "name": "Home",
  "owner": "Administrator",
@@ -259,29 +153,56 @@
  "pin_to_top": 1,
  "shortcuts": [
   {
-   "label": "Item",
-   "link_to": "Item",
+   "doc_view": "",
+   "label": "Service Request",
+   "link_to": "Service Request",
    "type": "DocType"
   },
   {
-   "label": "Customer",
-   "link_to": "Customer",
+   "doc_view": "",
+   "label": "Service Assessment",
+   "link_to": "Service Assessment",
    "type": "DocType"
   },
   {
-   "label": "Supplier",
-   "link_to": "Supplier",
+   "doc_view": "",
+   "icon": "integration",
+   "label": "Data Recovery Report",
+   "link_to": "Data Recovery Report",
+   "type": "Report"
+  },
+  {
+   "color": "#ECAD4B",
+   "doc_view": "",
+   "icon": "accounting",
+   "label": "Quotation",
+   "link_to": "Quotation",
    "type": "DocType"
   },
   {
-   "label": "Sales Invoice",
-   "link_to": "Sales Invoice",
+   "doc_view": "",
+   "label": "Lead",
+   "link_to": "Lead",
    "type": "DocType"
   },
   {
-   "label": "Leaderboard",
-   "link_to": "leaderboard",
-   "type": "Page"
+   "doc_view": "",
+   "label": "Service Request Return",
+   "link_to": "Service Request Return",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "icon": "setting",
+   "label": "Service Contract",
+   "link_to": "Service Contract",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Sales Order",
+   "link_to": "Sales Order",
+   "type": "DocType"
   }
  ]
 }

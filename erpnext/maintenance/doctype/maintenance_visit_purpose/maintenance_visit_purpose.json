@@ -81,8 +81,7 @@
    "in_list_view": 1,
    "label": "Work Done",
    "oldfieldname": "work_done",
-   "oldfieldtype": "Small Text",
-   "reqd": 1
+   "oldfieldtype": "Small Text"
   },
   {
    "fieldname": "prevdoc_doctype",
@@ -110,7 +109,7 @@
  "idx": 1,
  "istable": 1,
  "links": [],
- "modified": "2021-05-27 17:47:21.474282",
+ "modified": "2025-06-17 15:16:10.154398",
  "modified_by": "Administrator",
  "module": "Maintenance",
  "name": "Maintenance Visit Purpose",

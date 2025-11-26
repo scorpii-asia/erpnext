@@ -1,11 +1,6 @@
 {
  "category": "Modules",
- "charts": [
-  {
-   "chart_name": "Sales Order Trends",
-   "label": "Sales Order Trends"
-  }
- ],
+ "charts": [],
  "charts_label": "Selling ",
  "creation": "2020-01-28 11:49:12.092882",
  "developer_mode_only": 0,
@@ -16,6 +11,7 @@
  "hide_custom": 1,
  "icon": "sell",
  "idx": 0,
+ "is_default": 0,
  "is_standard": 1,
  "label": "Selling",
  "links": [
@@ -515,8 +511,8 @@
    "type": "Link"
   }
  ],
- "modified": "2020-12-01 13:38:35.971277",
- "modified_by": "Administrator",
+ "modified": "2021-11-08 08:53:45.881606",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "Selling",
  "name": "Selling",
  "onboarding": "Selling",
@@ -525,11 +521,9 @@
  "pin_to_top": 0,
  "shortcuts": [
   {
-   "color": "Grey",
-   "format": "{} Available",
-   "label": "Item",
-   "link_to": "Item",
-   "stats_filter": "{\n    \"disabled\":0\n}",
+   "doc_view": "",
+   "label": "Quotation",
+   "link_to": "Quotation",
    "type": "DocType"
   },
   {
@@ -539,24 +533,6 @@
    "link_to": "Sales Order",
    "stats_filter": "{\n    \"company\": [\"like\", '%' + frappe.defaults.get_global_default(\"company\") + '%'],\n    \"status\":[\"in\", [\"To Deliver\", \"To Deliver and Bill\"]]\n}",
    "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "format": "{} Open",
-   "label": "Sales Analytics",
-   "link_to": "Sales Analytics",
-   "stats_filter": "{ \"Status\": \"Open\" }",
-   "type": "Report"
-  },
-  {
-   "label": "Sales Order Analysis",
-   "link_to": "Sales Order Analysis",
-   "type": "Report"
-  },
-  {
-   "label": "Dashboard",
-   "link_to": "Selling",
-   "type": "Dashboard"
   }
  ],
  "shortcuts_label": "Quick Access"

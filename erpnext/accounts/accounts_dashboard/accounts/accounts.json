@@ -41,6 +41,18 @@
   {
    "chart": "Bank Balance",
    "width": "Full"
+  },
+  {
+   "chart": "EH P&L By Month",
+   "width": "Half"
+  },
+  {
+   "chart": "EHDR P&L By Month",
+   "width": "Half"
+  },
+  {
+   "chart": "EH P&L By Month",
+   "width": "Half"
   }
  ],
  "creation": "2020-07-17 11:25:34.796608",
@@ -50,8 +62,8 @@
  "idx": 0,
  "is_default": 0,
  "is_standard": 1,
- "modified": "2020-07-22 13:07:34.540574",
- "modified_by": "Administrator",
+ "modified": "2022-06-08 23:29:14.159605",
+ "modified_by": "ben.chua@3verhigher.com",
  "module": "Accounts",
  "name": "Accounts",
  "owner": "Administrator"
